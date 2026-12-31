@@ -22,7 +22,7 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
     .video-control-bar{position:absolute;z-index:7;inset:0;display:block;pointer-events:none}.video-control-bar .video-play-toggle{position:absolute;left:50%;top:50%;display:grid!important;place-items:center;width:68px;height:68px;min-height:68px;padding:0;border:1px solid #ffffffb5;border-radius:50%;transform:translate(-50%,-50%);background:#101624d9;color:white;font-size:0;box-shadow:0 8px 28px #0008;pointer-events:auto;cursor:pointer;backdrop-filter:blur(10px);transition:transform .2s}.video-control-bar .video-play-toggle:before{content:"";width:0;height:0;border-top:10px solid transparent;border-bottom:10px solid transparent;border-left:15px solid white;margin-left:5px}.video-control-bar .video-play-toggle[aria-label^="Pause"]:before{width:17px;height:20px;border:0;border-left:6px solid white;border-right:6px solid white;margin-left:0}.video-control-bar .video-play-toggle:hover{transform:translate(-50%,-50%) scale(1.08)}.iphone-screen.is-playing .video-control-bar .video-play-toggle{display:none!important}.video-filename{display:none!important}
     .deal-kind{color:var(--blue);margin-bottom:12px}.deal-link{color:var(--blue);font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-    .deal-copy{width:100%;max-width:380px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 12px 0}.deal-copy h3{margin:0}.deal-copy .body-copy{font-size:14px;margin:13px 0 20px}.deal-showcase{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:900px){.deal-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}.deal-showcase .video-card:last-child{grid-column:1/-1}}@media(max-width:620px){.deal-showcase{grid-template-columns:1fr}}
+    .deal-copy{width:100%;max-width:380px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 12px 0}.deal-copy h3{margin:0}.deal-copy .body-copy{font-size:14px;margin:13px 0 20px}.deal-showcase{grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 28px}@media(max-width:1050px){.deal-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.deal-showcase{grid-template-columns:1fr;gap:65px}}
     .collab-dialog{width:min(calc(100% - 36px),430px);margin:auto;padding:34px 28px 28px;border:1px solid var(--line);border-radius:26px;background:var(--ivory);color:var(--ink);box-shadow:0 30px 80px #202b3b55}.collab-dialog::backdrop{background:#202b3b99;backdrop-filter:blur(4px)}.collab-dialog h2{margin:0 40px 8px 0;font-size:30px}.collab-dialog>p{margin:0 0 22px;font-size:14px}.collab-close{position:absolute;top:18px;right:18px;width:44px;height:44px;border:0;border-radius:50%;background:#f1e6db;color:var(--ink);font-size:22px;line-height:1}.collab-option{display:flex;align-items:center;gap:15px;padding:16px;margin-top:12px;border:1px solid var(--line);border-radius:18px;background:white;transition:border-color .2s,box-shadow .2s}.collab-option:hover{border-color:var(--blue);box-shadow:0 10px 24px #1649c51f}.collab-option svg{flex:none;width:44px;height:44px;padding:9px;border-radius:13px;background:var(--blue);color:white}.collab-option.whatsapp svg{background:#25d366;color:white}.collab-option strong,.collab-option small{display:block}.collab-option small{margin-top:3px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.collab-dialog .collab-gmail{margin:18px 0 0;text-align:center;font-size:13px}
     .equal-youtube-video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#080d16}
   </style>
@@ -158,6 +158,21 @@
         <h3 class="card-heading">Data With Deepankar</h3>
         <p class="body-copy">A practical walkthrough of a real data engineering interview question, introducing Deepankar Pathak’s interview preparation kits.</p>
         <a class="deal-link" href="https://www.instagram.com/datawithdeepankar/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">↗</span></a>
+        <span class="video-status" role="status" aria-live="polite"></span>
+       </div>
+      </article>
+      <article class="video-card" data-video-slot="tutedude">
+       <div class="iphone-frame">
+        <div class="iphone-screen">
+         <video class="slot-video" playsinline preload="none" tabindex="0" aria-label="TuteDude collaboration video" poster="./assets/videos/tutedude-poster.jpg" src="./assets/videos/tutedude.mp4"></video>
+         <div class="video-control-bar"><button class="video-play-toggle" type="button" aria-label="Play TuteDude collaboration video"></button></div>
+        </div>
+       </div>
+       <div class="deal-copy">
+        <span class="micro deal-kind">GenAI / Education</span>
+        <h3 class="card-heading">TuteDude</h3>
+        <p class="body-copy">A Hinglish explainer on the difference between using AI tools and building them, introducing TuteDude’s GenAI course and its hands-on projects.</p>
+        <a class="deal-link" href="https://www.tutedude.com/" target="_blank" rel="noopener noreferrer">Visit TuteDude <span aria-hidden="true">↗</span></a>
         <span class="video-status" role="status" aria-live="polite"></span>
        </div>
       </article>
